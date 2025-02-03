@@ -2,6 +2,8 @@ from machine import ADC, Pin
 import neopixel
 import utime
 
+#### NOTE: 60 seconds running time
+
 led_pin = Pin(20, Pin.OUT) 
 num_leds = 1                                        # WS2813 Mini 只有一个 LED
 np = neopixel.NeoPixel(led_pin, num_leds)
